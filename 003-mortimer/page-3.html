@@ -1,16 +1,28 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><title>mortimer.html</title><style>body{margin:0;font:17px/1.5 'Times New Roman',serif;color:#1b1423;background:#1b1423}
-.page{max-width:44rem;margin:0 auto;padding:1rem 1.2rem 2rem;min-height:100vh;box-sizing:border-box}
-h1{font:28px 'Courier New',monospace;text-align:center;color:#8c2f4a;text-shadow:2px 2px 0 #e0b038;margin:.4rem 0 1rem}
-h2{font:22px 'Courier New',monospace;color:#1f5a86;margin:1rem 0 .3rem}
-nav{text-align:center;margin:.5rem 0 1rem}nav a,nav span{display:inline-block;margin:.1rem .3rem;padding:.1rem .6rem;border:2px solid #1b1423;background:#fff8;color:#1b1423;text-decoration:none}
-nav .here{background:#1b1423;color:#f4ecd6}
-blockquote{margin:.8rem 1rem;padding-left:.7rem;border-left:4px solid #8c2f4a;font-style:italic}
-.marquee{overflow:hidden;white-space:nowrap;background:#1b1423;color:#ffe48f;font-family:'Courier New',monospace;padding:.3rem 0;margin:.8rem 0}
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><title>mortimer</title><style>:root{--bg:#1c1b3a;--ink:#f1e9ff;--a:#ffd166;--b:#7bdff2;--card:#2d2b57;--a2:#ffd16633;--bf:'Courier New',Courier,monospace;--hf:'Comic Sans MS','Chalkboard SE','Segoe Print',cursive;--deco:none}*{box-sizing:border-box}
+html{background:var(--deco),var(--bg);min-height:100%}
+body{margin:0;font:18px/1.55 var(--bf);color:var(--ink)}
+.page{position:relative;max-width:44rem;margin:0 auto;padding:1.2rem 1.2rem 2rem;min-height:100vh}
+h1,h2{font-family:var(--hf)}
+h1{font-size:30px;margin:.4rem 0 1rem;line-height:1.15;color:var(--a)}
+h2{font-size:23px;color:var(--b);margin:1.1rem 0 .3rem}
+a{color:var(--b)}
+nav{margin:.5rem 0 1rem;text-align:center}
+nav a,nav span{display:inline-block;margin:.15rem .25rem;padding:.1rem .6rem;color:var(--ink)}
+nav .here{font-weight:bold}
+blockquote{margin:.8rem 1rem;padding-left:.8rem;border-left:5px solid var(--a);font-style:italic}
+.marquee{overflow:hidden;white-space:nowrap;background:var(--ink);color:var(--bg);font-family:var(--hf);padding:.3rem 0;margin:.8rem 0}
 .marquee span{display:inline-block;padding-left:100%;animation:m 9s linear infinite}@keyframes m{to{transform:translateX(-100%)}}
+.callout{background:var(--card);border:3px solid var(--a);padding:.6rem 1rem;margin:1rem 0;font-weight:bold}
+.divider{text-align:center;margin:1.2rem 0;color:var(--a);letter-spacing:.3em;font-family:var(--hf)}
 .blink{animation:b 1s steps(2) infinite}@keyframes b{50%{opacity:.25}}
 .rainbow{background:linear-gradient(90deg,#d9533b,#e0b038,#4a9a4a,#3a8fd6,#8c2f4a);-webkit-background-clip:text;background-clip:text;color:transparent}
-.border{border:3px double #8c2f4a;padding:.4rem}
+.border{border:3px double var(--a);padding:.4rem}
+.shake{display:inline-block;animation:s .3s linear infinite}@keyframes s{25%{transform:translate(1px,1px)}75%{transform:translate(-1px,-1px)}}
+.shadow{text-shadow:3px 3px 0 var(--a2)}
+.stamp{display:inline-block;border:3px solid var(--a);color:var(--a);padding:.1rem .6rem;transform:rotate(-3deg);text-transform:uppercase;font-weight:bold}
+.glow{text-shadow:0 0 6px var(--a),0 0 14px var(--a)}
+.tilt{display:inline-block;transform:rotate(2deg)}
 .uc{text-align:center;font:16px 'Courier New',monospace;background:repeating-linear-gradient(45deg,#e0b038 0 10px,#1b1423 10px 20px);color:#f4ecd6;padding:.3rem;text-shadow:1px 1px 0 #1b1423}
-footer{text-align:center;font-size:14px;color:#555;margin-top:2rem}
-.card{background:#fff8;border:3px solid #1b1423;padding:.5rem 1rem;margin:.8rem 0}
-@media (prefers-reduced-motion:reduce){.blink,.marquee span{animation:none}.marquee span{padding-left:.5rem}}</style></head><body style="background:#f4ecd6"><div class="page"><h1>Welcome to mortimer.html, page 3</h1><nav><a href="page-1.html">Page 1</a><a href="page-2.html">Page 2</a><span class="here">Page 3</span><a href="page-4.html">Page 4</a><a href="page-5.html">Page 5</a></nav><p class="">The beam beneath the soil line has been inspected by me personally, and found to be sound, unlike the shrew&#x27;s opinion of it.</p><p class="">Beneath the soil line the beam carries the whole burrow without once asking for thanks, which is more than I can say for the shrews.</p><p class="">Every joist here was chosen by a mole with standards, and the ceiling has not sagged once in my presence.</p><p class="">The eleventh joist was fitted without a single complaint from the timber, which is more than can be said for the shrew next door.</p><footer>Built by paw, between digs, by Mortimer the mole. Best viewed underground.<br><a href="../index.html">All his sites</a></footer></div></body></html>
+footer{text-align:center;font-size:14px;opacity:.75;margin-top:2rem}
+.card{background:var(--card);border:3px solid var(--ink);padding:.5rem 1rem;margin:.8rem 0}
+@media (prefers-reduced-motion:reduce){.blink,.marquee span,.shake{animation:none}.marquee span{padding-left:.5rem}}h1{font-size:26px}.page{max-width:60rem;display:flex;flex-wrap:wrap;gap:0 1.5rem}.page>.hd,.page>footer,.page>.uc{flex:1 0 100%}.page>nav{flex:0 0 11rem;text-align:left}.page>nav a,.page>nav span{display:block;margin:.2rem 0}.page>main{flex:1 1 18rem;min-width:0}@media(max-width:560px){.page>nav{flex-basis:100%;text-align:center}.page>nav a,.page>nav span{display:inline-block}}nav a,nav span{border-bottom:3px solid var(--a)}.card,.callout,blockquote.border,.border{border:2px solid var(--ink);box-shadow:8px 8px 0 var(--a);}</style></head><body><div class="page"><div class="hd"><h1>mortimer, page 3</h1></div><nav><a href="page-1.html">Page 1</a><a href="page-2.html">Page 2</a><span class="here">Page 3</span><a href="page-4.html">Page 4</a><a href="page-5.html">Page 5</a></nav><main><p class="">The beam beneath the soil line has been inspected by me personally, and found to be sound, unlike the shrew&#x27;s opinion of it.</p><p class="">Beneath the soil line the beam carries the whole burrow without once asking for thanks, which is more than I can say for the shrews.</p><p class="">Every joist here was chosen by a mole with standards, and the ceiling has not sagged once in my presence.</p><p class="">The eleventh joist was fitted without a single complaint from the timber, which is more than can be said for the shrew next door.</p></main><footer>Built by paw, between digs, by Mortimer the mole.<br><a href="../index.html">All his sites</a></footer></div></body></html>
